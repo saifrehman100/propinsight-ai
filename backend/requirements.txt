@@ -1,0 +1,42 @@
+# FastAPI and server
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+pydantic==2.5.0
+pydantic-settings==2.1.0
+email-validator==2.1.0
+
+# HTTP clients and scraping
+httpx==0.25.2
+beautifulsoup4==4.12.2
+lxml==4.9.3
+playwright==1.40.0
+selenium==4.16.0
+
+# AI/ML
+google-generativeai==0.3.2
+
+# Database
+firebase-admin==6.3.0
+redis==5.0.1
+
+# Data processing
+python-dateutil==2.8.2
+pytz==2023.3
+
+# Utilities
+python-dotenv==1.0.0
+tenacity==8.2.3
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+pytest-mock==3.12.0
+httpx==0.25.2
+
+# Development
+black==23.12.0
+flake8==6.1.0
+mypy==1.7.1
+isort==5.13.2

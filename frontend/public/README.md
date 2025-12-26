@@ -1,0 +1,1 @@
+# PropInsight AI Assets

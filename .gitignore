@@ -1,0 +1,65 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Environment variables
+.env
+.env.local
+.env.production.local
+.env.development.local
+.env.test.local
+*.env
+
+# Next.js
+.next/
+out/
+build/
+.swc/
+
+# Production
+build/
+dist/
+*.log
+logs/
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-*
+.DS_Store
+
+# Python
+*.egg-info/
+.eggs/
+venv/
+env/
+ENV/
+
+# Docker
+*.pid
+*.seed
+*.pid.lock
+
+# Misc
+.cache/
+.firebase/
+*.pem
+
+# Temporary documentation files (dev notes)
+*_FIX.md
+*_FIXES.md
+QUICK_TEST_GUIDE.md
+TESTING_GUIDE.md
+DEPLOYMENT.md
